@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="hicksmx_mvvm_contact_list.Views.MainPage"
+             Title="Add Contact">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Add Contact" FontSize="24" FontAttributes="Bold" />
+
+            <Label Text="Name" FontAttributes="Bold" />
+            <Entry Placeholder="Enter name" Text="{Binding Name}" />
+
+            <Label Text="Email" FontAttributes="Bold" />
+            <Entry Placeholder="Enter email" Text="{Binding Email}" Keyboard="Email" />
+
+            <Label Text="Phone" FontAttributes="Bold" />
+            <Entry Placeholder="Enter phone number" Text="{Binding Phone}" Keyboard="Telephone" />
+
+            <Label Text="Description" FontAttributes="Bold" />
+            <Editor Placeholder="Enter description" HeightRequest="100" Text="{Binding Description}" />
+
+            <Button Text="Save Contact" Command="{Binding SaveCommand}" Margin="0,10" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
